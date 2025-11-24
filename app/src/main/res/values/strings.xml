@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MyProfileApp</string>
+    <string name="mis_datos">Mis datos y pólizas</string>
+    <string name="perfil_contacto">Perfil y contacto</string>
+    <string name="mis_polizas">Mis pólizas</string>
+    <string name="pin_seguridad">PIN de seguridad</string>
+    <string name="modificar_pin">Modificar PIN de seguridad</string>
+    <string name="datos_personales">Datos personales y de contacto</string>
+    <string name="nombre_apellidos">Nombre y apellidos</string>
+    <string name="dni">DNI / NIF / Pasaporte</string>
+    <string name="fecha_nacimiento">Fecha de nacimiento</string>
+    <string name="email_principal">Email principal</string>
+    <string name="anadir_correo">Añadir/Editar correo</string>
+    <string name="telefono_movil">Teléfono móvil</string>
+    <string name="back_icon">Volver atrás</string>
+</resources>
